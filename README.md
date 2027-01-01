@@ -9,13 +9,13 @@ I'm an electrical and computer engineering student at TIET Patiala and Technical
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Rudhratej09/amr-warehouse-ros2"><img src="assets/warehouse.svg" width="100%" alt="Floor plan of the simulated warehouse with the robot facing a person"></a>
+<a href="https://github.com/Rudhratej09/amr-warehouse-ros2"><img src="assets/warehouse.svg" width="100%" alt="Floor plan of the simulated warehouse. The robot stops when a person steps in front of it"></a>
 <h3><a href="https://github.com/Rudhratej09/amr-warehouse-ros2">Warehouse AMR</a></h3>
 <p>A simulated warehouse robot that sends a stop command when it sees a person.</p>
 <p><code>ROS 2</code> <code>Gazebo</code> <code>YOLOv8</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://huggingface.co/spaces/rudhratej09/satquery-agentic"><img src="assets/satellite.svg" width="100%" alt="Contour map split into tiles with one tile picked out"></a>
+<a href="https://huggingface.co/spaces/rudhratej09/satquery-agentic"><img src="assets/satellite.svg" width="100%" alt="Contour map split into tiles. A search box moves across it and picks out the tiles that match"></a>
 <h3><a href="https://huggingface.co/spaces/rudhratej09/satquery-agentic">SatQuery AI</a></h3>
 <p>Ask questions about satellite images in plain English. Smart India Hackathon team project.</p>
 <p><code>Qwen3-VL</code> <code>QLoRA</code> <code>LLM agents</code></p>
@@ -23,13 +23,13 @@ I'm an electrical and computer engineering student at TIET Patiala and Technical
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Rudhratej09/TsunaGo-Shinazugawa"><img src="assets/market.svg" width="100%" alt="Many market options narrowing down to one route"></a>
+<a href="https://github.com/Rudhratej09/TsunaGo-Shinazugawa"><img src="assets/market.svg" width="100%" alt="Many market options narrowing down to one route at a time"></a>
 <h3><a href="https://github.com/Rudhratej09/TsunaGo-Shinazugawa">TsunaGo</a></h3>
 <p>Helps small Japanese companies choose a region, partner and price for entering India. <a href="https://tsuna-go-shinazugawa.vercel.app/">Try it live</a>.</p>
 <p><code>React</code> <code>LLM agents</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Rudhratej09/multimodal_driver_fatigue_monitor"><img src="assets/eyes.svg" width="100%" alt="An open eye, then a closed one, above a trace of eye openness that drops and stays low"></a>
+<a href="https://github.com/Rudhratej09/multimodal_driver_fatigue_monitor"><img src="assets/eyes.svg" width="100%" alt="Two eyes blinking and then closing, above a live trace of eye openness"></a>
 <h3><a href="https://github.com/Rudhratej09/multimodal_driver_fatigue_monitor">Driver Fatigue Monitor</a></h3>
 <p>Tells an awake driver from a drowsy one using eye, mouth and head movement.</p>
 <p><code>MediaPipe</code> <code>PyTorch</code> <code>XGBoost</code></p>
